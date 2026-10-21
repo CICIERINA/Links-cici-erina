@@ -1,10 +1,14 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Cici Gemoy | Official Links</title>
+  <meta name="theme-color" content="#3b0764">
+  <meta name="description" content="Official Links Cici Ghemoy — kontak resmi, Telegram, WhatsApp, komunitas, dan media sosial.">
+
+  <title>Cici Ghemoy | Official Links</title>
 
   <style>
     * {
@@ -19,7 +23,10 @@
       color: white;
       text-align: center;
       background:
-        linear-gradient(rgba(20, 8, 35, 0.45), rgba(15, 5, 30, 0.65)),
+        linear-gradient(
+          rgba(20, 8, 35, 0.45),
+          rgba(15, 5, 30, 0.72)
+        ),
         url("background.jpg") center/cover fixed;
       padding: 35px 15px;
     }
@@ -35,9 +42,11 @@
     }
 
     .avatar {
+      display: block;
       width: 105px;
       height: 105px;
       margin: 0 auto 18px;
+      object-fit: cover;
       border-radius: 50%;
       border: 3px solid #c77dff;
       background: linear-gradient(135deg, #7b2cbf, #c77dff);
@@ -61,26 +70,30 @@
     .section-title {
       margin: 25px 0 12px;
       font-size: 13px;
-      letter-spacing: 2px;
+      letter-spacing: 1.5px;
       color: #d8b4fe;
+      line-height: 1.6;
     }
 
     .link-button {
       display: block;
       width: 100%;
-      padding: 17px 20px;
+      padding: 17px 14px;
       margin: 12px 0;
       border-radius: 16px;
       text-decoration: none;
       color: white;
-      font-size: 16px;
+      font-size: 15px;
       font-weight: bold;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
       background: rgba(126, 34, 206, 0.35);
       border: 1px solid rgba(216, 180, 254, 0.6);
       box-shadow:
         0 0 10px rgba(168, 85, 247, 0.25),
         inset 0 0 15px rgba(255, 255, 255, 0.03);
-      transition: 0.25s;
+      transition: transform 0.25s, background 0.25s,
+                  box-shadow 0.25s;
     }
 
     .link-button:hover {
@@ -101,132 +114,202 @@
     .footer strong {
       color: #f3e8ff;
     }
+
+    @media (max-width: 400px) {
+      h1 {
+        font-size: 24px;
+      }
+
+      .link-button {
+        font-size: 14px;
+      }
+    }
   </style>
 </head>
 
 <body>
+  <main class="container">
 
-  <div class="container">
-
-    <div class="profile">
-      <img class="avatar" src="WhatsApp Image 2026-08-15 at 15.43.56.jpeg" alt="Cici Erina Ghemoy">
+    <header class="profile">
+      <img
+        class="avatar"
+        src="WhatsApp Image 2026-08-15 at 15.43.56.jpeg"
+        alt="Foto profil Cici Ghemoy"
+      >
 
       <h1>✨ CICI GHEMOY ✨</h1>
 
       <p class="subtitle">
-        Official Links & Community 💜
+        Official Links &amp; Community 💜
       </p>
-    </div>
-    
+    </header>
 
-     <div class="section-title">🚀 TOP REKOMENDASI TERBAIK 🚀</div>
+    <!-- TOP REKOMENDASI -->
+    <section>
+      <h2 class="section-title">
+        🚀 TOP REKOMENDASI TERBAIK 🚀
+      </h2>
 
-    <a class="link-button"
-       href="https://marinecorp.me/medan"
-       target="_blank">
-      🌐 MEDAN4D 💣
-    </a>
+      <a class="link-button"
+         href="https://marinecorp.me/medan"
+         target="_blank" rel="noopener noreferrer">
+        🌐 MEDAN4D 💣
+      </a>
+    </section>
 
-    
+    <!-- CONTACT RESMI -->
+    <section>
+      <h2 class="section-title">
+        📲 CONTACT RESMI CICI GEMOY
+      </h2>
 
-    <div class="section-title">📲 CONTACT RESMI CICI GEMOY</div>
+      <a class="link-button"
+         href="https://wa.me/6289526326891"
+         target="_blank" rel="noopener noreferrer">
+        📱 Chat WhatsApp Cici
+      </a>
 
-    <a class="link-button"
-       href="https://wa.me/6285218038670"
-       target="_blank">
-      📱 Chat WhatsApp Cici
-    </a>
+      <a class="link-button"
+         href="https://t.me/Cicigemoy01"
+         target="_blank" rel="noopener noreferrer">
+        ✈️ Chat Telegram 1 — @Cicigemoy01
+      </a>
 
-    <a class="link-button"
-       href="https://t.me/Cicigemoy01"
-       target="_blank">
-      ✈️ Chat Telegram 1 — @Cicigemoy01
-    </a>
+      <a class="link-button"
+         href="https://t.me/Cicigemoy02"
+         target="_blank" rel="noopener noreferrer">
+        ✈️ Chat Telegram 2 — @Cicigemoy02
+      </a>
+    </section>
 
-    <a class="link-button"
-       href="https://t.me/Cicigemoy02"
-       target="_blank">
-      ✈️ Chat Telegram 2 — @Cicigemoy02
-    </a>
+    <!-- CHAT WITH CICI -->
+    <section>
+      <h2 class="section-title">💬 CHAT WITH CICI</h2>
 
-  <div class="section-title">💬 CHAT WITH CICI</div>
+      <a class="link-button"
+         href="https://t.me/chatwithcicierina01"
+         target="_blank" rel="noopener noreferrer">
+        💜 Chat with Cici — Telegram 1
+      </a>
 
-    <a class="link-button"
-       href="https://t.me/chatwithcicierina01"
-       target="_blank">
-      💜 Chat with Cici — Telegram 1
-    </a>
+      <a class="link-button"
+         href="https://t.me/chatwithcicierina02"
+         target="_blank" rel="noopener noreferrer">
+        💜 Chat with Cici — Telegram 2
+      </a>
+    </section>
 
-    <a class="link-button"
-       href="https://t.me/chatwithcicierina02"
-       target="_blank">
-      💜 Chat with Cici — Telegram 2
-    </a>
+    <!-- PREDIKSI TELEGRAM -->
+    <section>
+      <h2 class="section-title">
+        📊 CHANNEL PREDIKSI TELEGRAM
+      </h2>
 
+      <a class="link-button"
+         href="https://t.me/prediksicicierina02"
+         target="_blank" rel="noopener noreferrer">
+        𝙿𝚁𝙴𝙳𝙸𝙺𝚂𝙸 𝙲𝙸𝙲𝙸 𝙶𝙴𝙼𝙾𝚈 1 🌙
+      </a>
 
-    <div class="section-title">📊 CHANNEL PREDIKSI</div>
+      <a class="link-button"
+         href="https://t.me/prediksicicierina01"
+         target="_blank" rel="noopener noreferrer">
+        𝙿𝚁𝙴𝙳𝙸𝙺𝚂𝙸 𝙲𝙸𝙲𝙸 𝙶𝙴𝙼𝙾𝚈 2 ✨
+      </a>
 
-    <a class="link-button"
-       href="https://t.me/prediksicicierina01"
-       target="_blank">
-      📈 Prediksi Harian 1
-    </a>
+      <a class="link-button"
+         href="https://t.me/prediksicicigemoy03"
+         target="_blank" rel="noopener noreferrer">
+        𝙿𝚁𝙴𝙳𝙸𝙺𝚂𝙸 𝙲𝙸𝙲𝙸 𝙶𝙴𝙼𝙾𝚈 3 ✨
+      </a>
 
-    <a class="link-button"
-       href="https://t.me/prediksicicierina02"
-       target="_blank">
-      📈 Prediksi Harian 2
-    </a>
+      <a class="link-button"
+         href="https://t.me/prediksichellireall"
+         target="_blank" rel="noopener noreferrer">
+        𝙿𝚁𝙴𝙳𝙸𝙺𝚂𝙸 𝙲𝙸𝙲𝙸 𝙶𝙴𝙼𝙾𝚈 4 ✨
+      </a>
+    </section>
 
+    <!-- PREDIKSI WHATSAPP -->
+    <section>
+      <h2 class="section-title">
+        📊 CHANNEL PREDIKSI WHATSAPP
+      </h2>
 
-    <div class="section-title">👥 KOMUNITAS</div>
+      <a class="link-button"
+         href="https://chat.whatsapp.com/KEpGa6DIbaN0IbnyIzaFDf"
+         target="_blank" rel="noopener noreferrer">
+        Cici Gemoy is here🪻
+      </a>
 
-        <a class="link-button"
-       href="https://chat.whatsapp.com/I0LomOqKbtwKw7150J8ZWF"
-       target="_blank">
-      💬 Gabung Grup WhatsApp 1
-    </a>
+      <a class="link-button"
+         href="https://chat.whatsapp.com/Kwe6ou26lb8FydRVv1MgC0?s=cl&amp;p=a&amp;mlu=4&amp;ilr=4"
+         target="_blank" rel="noopener noreferrer">
+        CICI GEMOY 1 ❤️‍🔥
+      </a>
 
-        <a class="link-button"
-       href="https://chat.whatsapp.com/IamJhcjyHXSHIevQgqDdPE"
-       target="_blank">
-      💬 Gabung Grup WhatsApp 2
-    </a>
+      <a class="link-button"
+         href="https://chat.whatsapp.com/IamJhcjyHXSHIevQgqDdPE"
+         target="_blank" rel="noopener noreferrer">
+        CICI GEMOY 2 ❤️‍🔥
+      </a>
 
-    <a class="link-button"
-       href="https://www.facebook.com/share/g/18vnsiVEJB/"
-       target="_blank">
-      📘 Gabung Grup Facebook
-    </a>
+      <a class="link-button"
+         href="https://chat.whatsapp.com/FhRAcaKdwlp6IlPQZ7m0fe"
+         target="_blank" rel="noopener noreferrer">
+        CICI GEMOY 3 ❤️‍🔥
+      </a>
 
-    <a class="link-button"
-       href="https://whatsapp.com/channel/0029Vb8kIvJCHDyjb8Kzki08"
-       target="_blank">
-      📢 Ikuti Saluran WhatsApp
-    </a>
+      <a class="link-button"
+         href="https://chat.whatsapp.com/GKLMIXXX2xf9E6gjdufFES"
+         target="_blank" rel="noopener noreferrer">
+        CICI GEMOY 4 ❤️‍🔥
+      </a>
+    </section>
 
+    <!-- KOMUNITAS -->
+    <section>
+      <h2 class="section-title">👥 KOMUNITAS</h2>
 
-    <div class="section-title">🌐 MEDIA SOSIAL RESMI</div>
+      <a class="link-button"
+         href="https://www.facebook.com/share/g/18vnsiVEJB/"
+         target="_blank" rel="noopener noreferrer">
+        📘 Gabung Grup Facebook
+      </a>
 
-    <a class="link-button"
-       href="https://www.tiktok.com/@cicierinaofficial?_r=1&_t=ZS-98AJJRZZzXh"
-       target="_blank">
-      🎵 TikTok Official
-    </a>
+      <a class="link-button"
+         href="https://whatsapp.com/channel/0029Vb8kIvJCHDyjb8Kzki08"
+         target="_blank" rel="noopener noreferrer">
+        📢 Ikuti Saluran WhatsApp
+      </a>
+    </section>
 
-    <a class="link-button"
-       href="https://www.facebook.com/profile.php?id=61573268827746"
-       target="_blank">
-      📘 Facebook Official
-    </a>
+    <!-- MEDIA SOSIAL -->
+    <section>
+      <h2 class="section-title">
+        🌐 MEDIA SOSIAL RESMI
+      </h2>
 
+      <a class="link-button"
+         href="https://www.tiktok.com/@cicierinaofficial?_r=1&amp;_t=ZS-98AJJRZZzXh"
+         target="_blank" rel="noopener noreferrer">
+        🎵 TikTok Official
+      </a>
 
-    <div class="footer">
-      ⭐️ Terima kasih atas dukungan dan kepercayaan kalian.<br>
+      <a class="link-button"
+         href="https://www.facebook.com/profile.php?id=61573268827746"
+         target="_blank" rel="noopener noreferrer">
+        📘 Facebook Official
+      </a>
+    </section>
+
+    <footer class="footer">
+      ⭐️ Terima kasih atas dukungan dan kepercayaan kalian.
+      <br>
       <strong>💜 CICI GHEMOY 💜</strong>
-    </div>
+    </footer>
 
-  </div>
-
+  </main>
 </body>
 </html>
+```
